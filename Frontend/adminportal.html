@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Admin Product Dashboard</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="adminportal.css">
+</head>
+<body>
+
+<header class="topbar">
+    <h2>Admin Product Management</h2>
+    <button id="logoutBtn">Logout</button>
+</header>
+
+<main class="container">
+
+    <section class="card">
+        <h3>Add / Update Product</h3>
+
+        <form id="productForm">
+            <input type="hidden" id="productid">
+
+            <div class="grid">
+                <input type="text" id="name" placeholder="Product Name" required>
+                <input type="number" id="price" placeholder="Price" min="1" required>
+                <input type="text" id="brand" placeholder="Brand" required>
+                <input type="text" id="category" placeholder="Category" required>
+                <input type="number" id="stockQuantity" placeholder="Stock Quantity" min="0" required>
+            </div>
+
+            <textarea id="description" placeholder="Product Description" required></textarea>
+
+            <div class="row">
+                <label class="checkbox">
+                    <input type="checkbox" id="isAvailable"> Available
+                </label>
+                <input type="file" id="imageFile" accept="image/*" required>
+            </div>
+
+            <img id="preview">
+
+            <button type="submit" class="primary-btn">Save Product</button>
+        </form>
+    </section>
+
+    <section class="card">
+        <h3>Get / Delete Product</h3>
+
+        <div class="actions">
+            <input type="number" id="getId" placeholder="Product ID">
+            <button onclick="getProduct()">Get</button>
+
+            <input type="number" id="deleteId" placeholder="Product ID">
+            <button class="danger" onclick="deleteProduct()">Delete</button>
+        </div>
+
+        <pre id="productResult"></pre>
+    </section>
+
+</main>
+
+<script src="adminportal.js"></script>
+</body>
+</html>

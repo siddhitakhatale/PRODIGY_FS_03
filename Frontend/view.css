@@ -1,0 +1,115 @@
+*{
+    padding:0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+body{
+    background-color: rgba(223, 224, 227, 0.915);
+    color: rgb(219, 229, 239);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px;
+    background-color: #111;
+}
+nav{
+    display: flex;
+    gap: 37px;
+    align-items: center;
+}
+nav a{
+    text-decoration: none;
+    color: aliceblue;
+    font-weight: 800;
+    font-size: 20px;
+}
+nav #search{
+    padding: 6px 10px;
+    padding-right: 100px;
+    border: none;
+    outline: none;
+    
+}
+nav a:hover{
+    color: rgb(148, 148, 185);
+}
+nav i{
+    font-size:22px;
+}
+.product-details{
+    width: 900px;
+    margin: 100px auto;
+    padding: 20px;
+    box-shadow: 0px 40px 70px rgba(0, 0, 0, 0.2);
+    height: 700px;
+}
+.product-card{
+    display: flex;
+    gap: 40px;
+    height: 550px;
+    margin-top: 40px;
+    padding:0px 20px;
+   
+}
+.product-card p{
+    font-weight: 800;
+    color: darkslategrey;
+    margin-top:10px;
+    font-size: 28px;
+}
+.product-card h2{
+    margin-top: 80px;
+    margin-bottom: 10px;
+    color: rgb(31, 3, 7);
+    font-weight: bolder;
+    font-size: 30px;
+}
+.product-image {
+    width: 500px;
+    height: 500px;
+    height: auto;
+    border-radius: 10px;
+    padding: 20px;
+}
+.product-info{
+    flex:1;
+}
+
+.price{
+    font-size: 35px;
+    font-weight: bold;
+    color: rgb(33, 59, 63);
+    font-weight: bolder;
+    margin-top: 20px;
+}
+#des{
+    color: rgb(20, 20, 69);
+    margin-top: 30px;
+    font-size: 20px;
+    font-weight: 700;
+}
+#is{
+    color: green;
+    font-weight: 600;
+}
+.cart-btn{
+    margin-top: 20px;
+    padding: 15px 30px;
+    background-color: black;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 16px;
+    margin-top: 50px;
+    margin-left: 20px;
+    border-radius: 5px;
+}
+.cart-btn:hover{
+    background-color: darkgrey;
+}

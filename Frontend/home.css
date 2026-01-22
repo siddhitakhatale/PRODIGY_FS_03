@@ -1,0 +1,148 @@
+*{
+    padding:0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+body{
+    background-color: rgba(223, 224, 227, 0.915);
+    color: rgb(219, 229, 239);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px;
+    background-color: #111;
+}
+nav{
+    display: flex;
+    gap: 37px;
+    align-items: center;
+}
+nav a{
+    text-decoration: none;
+    color: aliceblue;
+    font-weight: 800;
+    font-size: 20px;
+}
+nav #search{
+    padding: 6px 10px;
+    padding-right: 100px;
+    border: none;
+    outline: none;
+    
+}
+nav a:hover{
+    color: rgb(185, 239, 241);
+}
+nav i{
+    font-size:22px;
+}
+.products-container{
+    display: flex;
+  
+    gap: 20px;
+    padding: 30px;
+    height:100%;
+   
+    /* box-shadow: 0 13px 200px rgba(0, 0, 0, 0.2); */
+}
+.product-card{
+    background-color:#1e1e1e ;
+    border-radius: 10px;
+    padding: 15px;
+    color: white;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.6);
+    transition: transform 0.2s;
+    position: relative;
+}
+.product-card:hover{
+    transform:scale(1.03);
+}
+.product-card img{
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+.product-card h3{
+    margin: 10px 0 5px;
+    font-size: 18px;
+    cursor: pointer;
+    color: #f9fafb;
+}
+.product-card h3:hover{
+    color: rgb(164, 191, 240);
+}
+
+.product-card p:first-of-type{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 8px;
+    font-size: 17px;
+    font-weight: bold;
+  
+}
+
+.product-card p:nth-of-type(2){
+    font-size: 16px;
+    font-weight:400 ;
+    color: #cbd5e1c1;
+    margin-top: 4px;
+    
+}
+
+
+.product-card i{
+    color: whitesmoke;
+    font-weight: bold;
+    font-size: 20px;
+    position: absolute;
+    right: 15px;
+    bottom: 55px; /* aligns with price */
+    font-size: 25px;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+.footer{
+    background-color: #000;
+    color: #ccc;
+    display: flex;
+    justify-content: space-between;
+    padding: 30px 50px;
+    margin-top: auto;
+}
+
+.footer-section{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.footer-section h2,
+.footer-section h3{
+    color: white;
+}
+
+.footer-section a{
+    text-decoration: none;
+    color: #ccc;
+    font-size: 16px;
+}
+
+.footer-section a:hover{
+    color: blue;
+}
+
+.footer-section p{
+    font-size: 16px;
+}
+
+.footer{
+    flex-wrap: wrap;
+    gap: 20px;
+}
