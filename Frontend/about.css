@@ -1,0 +1,87 @@
+*{
+    padding:0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+body{
+    background-color: rgba(223, 224, 227, 0.915);
+    color: rgb(219, 229, 239);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px;
+    background-color: #111;
+}
+nav{
+    display: flex;
+    gap: 37px;
+    align-items: center;
+}
+nav a{
+    text-decoration: none;
+    color: aliceblue;
+    font-weight: 800;
+    font-size: 20px;
+}
+nav #search{
+    padding: 6px 10px;
+    padding-right: 100px;
+    border: none;
+    outline: none;
+    
+}
+nav a:hover{
+    color: rgb(185, 239, 241);
+}
+nav i{
+    font-size:22px;
+}
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.info{
+    margin-top: 100px;
+    height: auto;
+    width: 800px;
+    padding: 50px;
+    text-align: center;
+    box-shadow: 10px 22px 40px rgba(0, 0, 0, 0.2);
+    background-color: rgb(252, 254, 255);
+    color: darkslategrey;
+}
+.info h1{
+   
+    font-size: 40px;
+    margin-top: 10px;
+    margin-bottom: 30px;
+    color: black;
+}
+.info h2,p{
+   
+    padding: 10px;
+}
+.info p{
+    font-weight: 400;
+    font-size: 21px;
+    letter-spacing: 1px;
+}
+.info h2{
+    margin-top: 20px;
+    color: rgb(27, 47, 47);
+     font-weight: bolder;
+    font-size: 28px;
+}
+.info li{
+    text-decoration: none;
+    overflow: hidden;
+    letter-spacing: 1px;
+    font-weight: 400;
+    font-size: 21px;
+}

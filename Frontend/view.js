@@ -28,7 +28,7 @@ function renderProduct(product){
             ? `data:${imageType};base64,${product.imageData}`
             : "placeholder.jpg";
     let productAvailable;
-    if(product.isAvailable==="true"){
+    if(product.available===true){
         productAvailable="In stock"
     }
     else{
